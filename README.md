@@ -1,5 +1,15 @@
 # ESP32 Ampee Pusher
 
+This project was completely generated (with the exception of a couple debug print statements and a couple comments) using GitHub Copilot.  The transcript can be found in copilot-transcript.txt.  It was an experiment in generative coding using the Ampee enphase_bridge.py code as a basis targeting an ESP32-C3 Supermini.  Near the end of the transcript one can see where an updated section of the Python script was used to update the resulting C++ code to handle battery measurements.
+
+Visit https://www.ampee.io for more details on their solution.
+
+## Using HTTPS 
+
+The solution uses HTTP  rather than HTTPS.  If you want to make changes to use HTTPS, the following are instructions for generating a self signed certificate (also written by Copilot).  
+
+For information regarding trust anchors, refer to TRUST_ANCHORS.MD.
+
 ## Generate a self-signed certificate for a device
 
 These steps generate a unique TLS server certificate and private key for one
@@ -82,5 +92,6 @@ alone does not enable HTTPS. HTTPS support would need to be added to the
 firmware before these files can be used as the device's server identity.
 
 `include/bridge_ca_certs.h` serves a different purpose: it contains public CA
-trust anchors used to verify HTTPS connections to Enphase and Ampee. Do not
-replace those trust anchors with this device's self-signed certificate.
+trust anchors used to verify HTTPS connections to Enphase and Ampee. 
+
+*Do not replace those trust anchors with this device's self-signed certificate.*
