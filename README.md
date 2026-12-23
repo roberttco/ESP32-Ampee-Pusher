@@ -8,7 +8,7 @@ Visit https://www.ampee.io for more details on their solution.
 
 The solution uses HTTP  rather than HTTPS.  If you want to make changes to use HTTPS, the following are instructions for generating a self signed certificate (also written by Copilot).  
 
-For information regarding trust anchors, refer to [TRUST_ANCHORS.MD](TRUST_ANCHORS.md).
+For information regarding trust anchors, refer to [TRUST_ANCHORS.MD](/TRUST_ANCHORS.md).
 
 ## Generate a self-signed certificate for a device
 
